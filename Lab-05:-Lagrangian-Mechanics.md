@@ -1,0 +1,9 @@
+# Lagrangian Mechanics
+So far, we have been using Newtonian mechanics to perform our animations. This begs the question: why do we need to learn a new system if Newton works well? To answer that, let us remind ourselves of Newton's second law:
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=\LARGE&space;F&space;=&space;mx''(t)" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\LARGE&space;F&space;=&space;mx''(t)" title="\LARGE F = mx''(t)" /></a>
+
+What we notice from this equation is that it expresses the relationship between force and acceleration through vectors. These vectors are written in standard cartesian coordinates. So where's the problem? Suppose we have a problem that either requires or is easier to express in a different coordinate system (polar for example). If we wanted to use Newton's formulation, we would have to do the conversion from cartesian to polar coordinates and then do the integrations and other computations in the new system. This is very tedious work and is highly error-prone. What we would want then, is a system that is coordinate *indepdendent*. This is where Lagrangian equations come in. Due to the way they are formulated, they are independent of the coordinate system used, which means that we can now express more complex models with simpler coordinate systems (or more appropriate ones as the case may be) and not have to worry about unnecessarily complex computations.
+
+## Gravity in 2D
+In this lab, we will derive the Lagrangian equations for gravity in 2D and implement them into the appropriate place inside `updateGeometry` for `Planet.cpp`. Once your equations are correctly implemented, the planet should orbit the sun. For reference, you can use [this](http://www.physicsinsights.org/lagrange_1.html).
